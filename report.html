@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue - Micro-Problems PK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Micro-Problems PK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="report.html">Report Issue</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2 id="formTitle">Report a New Issue</h2>
+            <br>
+            <form id="reportForm">
+                <input type="hidden" id="issueId">
+
+                <div class="form-group">
+                    <label>Problem Title</label>
+                    <input type="text" id="title" placeholder="e.g. Broken Street Light" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Electricity">Electricity</option>
+                        <option value="Water">Water</option>
+                        <option value="Roads">Roads</option>
+                        <option value="Sanitation">Sanitation / Garbage</option>
+                        <option value="Traffic">Traffic</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>City / Area</label>
+                    <input type="text" id="city" placeholder="e.g. Karachi, Gulshan-e-Iqbal" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="description" rows="4" placeholder="Describe the issue..."></textarea>
+                </div>
+
+                <div class="form-group" id="statusGroup" style="display:none;">
+                    <label>Status</label>
+                    <select id="status">
+                        <option value="Pending">Pending</option>
+                        <option value="Resolved">Resolved</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="submitBtn">Submit Report</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Micro-Problems of Pakistan | Student Project 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

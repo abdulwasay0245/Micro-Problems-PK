@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Micro-Problems PK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Micro-Problems PK</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="report.html">Report Issue</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 style="margin-bottom: 20px;">Issues Dashboard</h2>
+
+        <div class="filters">
+            <label>Filter by Status: </label>
+            <select id="filterStatus" onchange="filterIssues()">
+                <option value="All">All</option>
+                <option value="Pending">Pending</option>
+                <option value="Resolved">Resolved</option>
+            </select>
+        </div>
+
+        <div id="issuesList">
+            <p>Loading issues...</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Micro-Problems of Pakistan | Student Project 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
